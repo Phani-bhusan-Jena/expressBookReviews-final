@@ -1,0 +1,7 @@
+# Contributing Guidelines – Maintained by Phanibhusan Jena
+
+1. Fork this repository.
+2. Create a new branch for your feature or fix.
+3. Commit changes with clear messages.
+4. Push your branch.
+5. Create a Pull Request for review by *Phanibhusan Jena*.

@@ -1,0 +1,5 @@
+# Code of Conduct
+
+This project follows standard open-source behaviour guidelines.
+
+For any concerns or violations, contact *Phanibhusan Jena*.

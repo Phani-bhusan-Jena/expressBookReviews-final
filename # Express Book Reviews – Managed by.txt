@@ -1,0 +1,18 @@
+# Express Book Reviews – Managed by Phanibhusan Jena
+
+This project is an Express.js application that allows users to register, log in, and review books.
+
+## Author
+*Phanibhusan Jena*
+
+## Features
+- User registration and login  
+- Book review system  
+- Protected routes  
+- JWT authentication  
+
+## Technology Used
+- Node.js  
+- Express.js  
+- JSON Web Token  
+- File-based data storage
